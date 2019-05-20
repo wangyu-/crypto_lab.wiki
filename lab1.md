@@ -89,7 +89,7 @@ long cal_weight(string &s)
 ```
 每遇到一个字母或空格，加5分。每遇到一个数字加0分。 遇到不可打印字符扣100分，遇到非ASCII码扣1000分。
 
-### 对结果排序,取打分最高的key,把对应的原文记录下来
+### 对结果排序,取打分最高的topk个key,把key和对应的原文记录下来
 ```
     sort(result_list.begin(),result_list.end(),cmp);
     for(int i=0;i<result_list.size()&&i<top_to_show;i++)
